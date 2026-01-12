@@ -10,9 +10,8 @@ import { STEP_PATH } from "@/constants/routes";
 import { downloadManualPdf } from "@/lib/guides";
 
 const TEXT = {
-  FOOTER: "U-SEP Made in Korea",
-  SUBTITLE: "Your Simplified EnergyPlus",
-  TITLE: "U-SEP",
+  FOOTER: "Energy Studio Made in Korea",
+  TITLE: "Energy Studio",
 };
 
 const LandingPage = () => {
@@ -38,7 +37,6 @@ const LandingPage = () => {
             <img alt="signature-logo" src={logo} />
             <div className="flex flex-col items-center gap-4">
               <p className="text-primary text-6xl font-bold">{TEXT.TITLE}</p>
-              <p className="text-neutral480 text-4xl">{TEXT.SUBTITLE}</p>
             </div>
           </div>
           <div className="flex flex-col items-center gap-12">

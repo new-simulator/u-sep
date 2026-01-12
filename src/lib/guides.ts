@@ -12,7 +12,7 @@ export const downloadManualPdf = async () => {
   }
 
   const link = document.createElement("a");
-  link.href = `${window.location.origin}/U-SEP 사용 매뉴얼.pdf`;
-  link.download = "U-SEP 사용 매뉴얼.pdf";
+  link.href = `${window.location.origin}/Energy Studio 사용 매뉴얼.pdf`;
+  link.download = "Energy Studio 사용 매뉴얼.pdf";
   link.click();
 };

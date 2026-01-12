@@ -12,7 +12,7 @@ const logDir = path.join(process.resourcesPath ?? __dirname, "logs");
 if (!fs.existsSync(logDir)) {
   fs.mkdirSync(logDir, { recursive: true });
 }
-const logFilePath = path.join(logDir, "u-sep.log");
+const logFilePath = path.join(logDir, "energy studio.log");
 const logStream = fs.createWriteStream(logFilePath, { flags: "a" });
 
 function log(...messages) {
@@ -302,11 +302,11 @@ async function createWindow() {
   });
 
   ipcMain.handle("manual:save", async () => {
-    const pdfPath = path.join(__dirname, "U-SEP 사용 매뉴얼.pdf");
+    const pdfPath = path.join(__dirname, "Energy Studio 사용 매뉴얼.pdf");
 
     const { canceled, filePath } = await dialog.showSaveDialog({
       title: "매뉴얼 PDF 다운로드",
-      defaultPath: "U-SEP 사용 매뉴얼.pdf",
+      defaultPath: "Energy Studio 사용 매뉴얼.pdf",
       filters: [{ name: "PDF", extensions: ["pdf"] }],
     });
 
@@ -326,7 +326,7 @@ async function createWindow() {
     return path.join(
       process.resourcesPath,
       "videos",
-      "U-SEP_Tutorial.mp4",
+      "Energy Studio_Tutorial.mp4",
     );
   });
 

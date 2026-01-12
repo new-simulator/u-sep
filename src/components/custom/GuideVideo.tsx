@@ -24,7 +24,7 @@ export const GuideVideo = () => {
         setVideoSrc(`file://${path}`);
       });
     } else {
-      setVideoSrc("/U-SEP_Tutorial.mp4");
+      setVideoSrc("/Energy Studio_Tutorial.mp4");
     }
   }, []);
 

@@ -1,5 +1,5 @@
 {
-  "name": "U-SEP",
+  "name": "energy-studio",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -136,7 +136,7 @@
   },
   "build": {
     "appId": "com.example.gr-simulator",
-    "productName": "U-SEP",
+    "productName": "Energy Studio",
     "icon": "public/temp-logo.ico",
     "files": [
       "dist/**/*",
@@ -156,8 +156,8 @@
     ],
     "extraResources": [
       {
-        "from": "public/U-SEP_Tutorial.mp4",
-        "to": "videos/U-SEP_Tutorial.mp4"
+        "from": "public/Energy Studio_Tutorial.mp4",
+        "to": "videos/Energy Studio_Tutorial.mp4"
       }
     ],
     "win": {
@@ -173,7 +173,7 @@
       "deleteAppDataOnUninstall": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "shortcutName": "U-SEP",
+      "shortcutName": "Energy Studio",
       "runAfterFinish": true,
       "allowElevation": true,
       "packElevateHelper": true

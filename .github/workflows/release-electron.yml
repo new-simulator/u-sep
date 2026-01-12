@@ -54,7 +54,7 @@ jobs:
       # 7. 플랫폼별 설치 파일만 묶기
       - name: Archive Windows Installer
         if: matrix.os == 'windows-latest'
-        run: Compress-Archive -Path dist\*.exe -DestinationPath U-SEP-${{ github.ref_name }}-win.zip
+        run: Compress-Archive -Path dist\*.exe -DestinationPath "Energy Studio-${{ github.ref_name }}-win.zip"
         shell: pwsh
 
       # 8. 마지막 release 라벨 PR 본문 추출
@@ -78,7 +78,7 @@ jobs:
         uses: softprops/action-gh-release@v1
         with:
           tag_name: ${{ github.ref_name }}
-          files: U-SEP-${{ github.ref_name }}-win.zip
+          files: "Energy Studio-${{ github.ref_name }}-win.zip"
           draft: false
           generate_release_notes: false
           body: ${{ steps.last_pr.outputs.pr_body }}
